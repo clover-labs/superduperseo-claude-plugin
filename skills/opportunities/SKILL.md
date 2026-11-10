@@ -1,5 +1,5 @@
 ---
-description: What to improve on a SuperDuperSEO site from what people already search in Google (rising searches, better titles, sections to add, pages that split a search, new pages) and links to the site. Use when the user wants more clicks from Google or asks what to improve.
+description: "What to improve on a SuperDuperSEO site from what people already search in Google (rising searches, better titles, sections to add, pages that split a search, new pages) and links to the site. Use when the user wants more clicks from Google or asks what to improve."
 argument-hint: "[site]"
 ---
 

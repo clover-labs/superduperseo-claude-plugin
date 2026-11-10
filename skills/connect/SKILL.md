@@ -1,5 +1,5 @@
 ---
-description: Make this codebase show the pages SuperDuperSEO writes, with their SEO tags, structured data and sitemap, through the @superduperseo/content SDK. Use when connecting a site or adding its blog, and after a deploy to check the live site.
+description: "Make this codebase show the pages SuperDuperSEO writes, with their SEO tags, structured data and sitemap, through the @superduperseo/content SDK. Use when connecting a site or adding its blog, and after a deploy to check the live site."
 argument-hint: "[site]"
 ---
 

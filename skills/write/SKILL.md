@@ -1,5 +1,5 @@
 ---
-description: Write one page for a SuperDuperSEO site, either by SuperDuperSEO (researched, in the site's voice, price shown first) or with the user, then check it and publish it when they say so. Use when the user wants a specific page or post.
+description: "Write one page for a SuperDuperSEO site, either by SuperDuperSEO (researched, in the site's voice, price shown first) or with the user, then check it and publish it when they say so. Use when the user wants a specific page or post."
 argument-hint: "[topic] [site]"
 ---
 

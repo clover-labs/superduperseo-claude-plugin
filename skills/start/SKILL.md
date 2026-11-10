@@ -1,5 +1,5 @@
 ---
-description: Set up SuperDuperSEO for a website, from adding it to its first page going live (pace, author, topics, connecting this codebase, balance). Use when the user wants SEO pages, a blog that writes itself, or to start with SuperDuperSEO.
+description: "Set up SuperDuperSEO for a website, from adding it to its first page going live (pace, author, topics, connecting this codebase, balance). Use when the user wants SEO pages, a blog that writes itself, or to start with SuperDuperSEO."
 argument-hint: "[site, e.g. example.com]"
 ---
 

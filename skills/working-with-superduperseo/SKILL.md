@@ -1,5 +1,5 @@
 ---
-description: How to work with the SuperDuperSEO tools well: ask before spending, never ask for secrets, keep the user's own words theirs, and where to start. Use whenever you use a SuperDuperSEO tool.
+description: "How to work with the SuperDuperSEO tools well: ask before spending, never ask for secrets, keep the user's own words theirs, and where to start. Use whenever you use a SuperDuperSEO tool."
 user-invocable: false
 ---
 

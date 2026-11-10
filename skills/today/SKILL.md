@@ -1,5 +1,5 @@
 ---
-description: How the user's SuperDuperSEO sites are doing and what needs them: what rose, fell or is new in Google, pages written and published, and the inbox. Use when the user asks how their SEO or blog is doing, what's new, or what to do next.
+description: "How the user's SuperDuperSEO sites are doing and what needs them: what rose, fell or is new in Google, pages written and published, and the inbox. Use when the user asks how their SEO or blog is doing, what's new, or what to do next."
 argument-hint: "[site, or nothing for every site]"
 ---
 
