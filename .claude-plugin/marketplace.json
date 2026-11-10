@@ -1,0 +1,14 @@
+{
+  "name": "superduperseo",
+  "description": "SuperDuperSEO for Claude Code",
+  "owner": {
+    "name": "Clover Labs"
+  },
+  "plugins": [
+    {
+      "name": "superduperseo",
+      "source": "./",
+      "description": "SEO pages written, hosted, published and measured for your site, run from your coding agent."
+    }
+  ]
+}
