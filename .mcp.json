@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://app.superduperseo.com/mcp",
       "headers": {
-        "X-SuperDuperSEO-Client": "claude-plugin/0.1.1"
+        "X-SuperDuperSEO-Client": "claude-plugin/0.2.0"
       }
     }
   }

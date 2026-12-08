@@ -24,6 +24,7 @@ If you added the server before with `claude mcp add superduperseo ...`, remove t
 | `/superduperseo:today` | What moved in Google, what was written and published, and what needs you |
 | `/superduperseo:write "topic"` | One page: written by SuperDuperSEO (price shown first) or by you and Claude, checked, published when you say |
 | `/superduperseo:opportunities` | The best changes from what people already search: rising searches, better titles, sections, new pages |
+| `/superduperseo:grow` | Where to post about the site: Reddit and Hacker News threads asking for what it offers or what people build, directories, subreddit posts, each drafted for your own accounts |
 
 You can also just ask ("how is my blog doing?", "write a page about sofa removal"): Claude uses the same tools.
 
